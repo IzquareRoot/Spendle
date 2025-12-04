@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pandas
+scikit-learn
+joblib
+pytesseract
+opencv-python-headless
+Pillow
+streamlit
+tqdm
+python-Levenshtein
+python-dateutil
+ultralytics
+SQLAlchemy
+python-dotenv
+httpx
+psycopg2-binary
+python-jose[cryptography]
+google-cloud-vision
+# PaddleOCR-VL 
+paddlepaddle-gpu==3.2.0
+paddleocr[doc-parser]
